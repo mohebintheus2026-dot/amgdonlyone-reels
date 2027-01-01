@@ -1,0 +1,16 @@
+{
+  "title": "Flavor Hive locations opened in 2026",
+  "source": "Links from Amgad (Georgetown link found in DC Spot article)",
+  "clips": [
+    {"location": "Manassas, VA", "reel": "https://www.instagram.com/reel/DTgY1tfETsV/"},
+    {"location": "Rockville, MD", "reel": "https://www.instagram.com/reel/DUqs-m1Efi2/", "date": "2026-02-12"},
+    {"location": "Rockville, MD (2)", "reel": "https://www.instagram.com/reel/DUlR_1ZkYie/", "date": "2026-02-12"},
+    {"location": "Glen Allen, VA", "reel": "https://www.instagram.com/reel/DYh3VoTR7_p/", "date": "2026-05"},
+    {"location": "Waldorf, MD", "reel": "https://www.instagram.com/reel/DbWzFPkxlUQ/", "date": "2026-07-30"},
+    {"location": "Georgetown, DC", "reel": "https://www.instagram.com/flavorhivetruck/reel/DceQrVlKB7a/", "date": "2026-08-27"},
+    {"location": "Stafford, VA", "reel": "https://www.instagram.com/reel/DeQBNdKqj7M/", "date": "2026-10-09"},
+    {"location": "Chesterfield, VA", "reel": "https://www.instagram.com/reel/DhB9PAwK8xK/", "date": "2026-12-18"},
+    {"location": "Potomac Yard, Alexandria, VA", "reel": "https://www.instagram.com/reel/DhObAJvKZjS/", "date": "2026-12-22"}
+  ],
+  "missing": ["Huntington, Alexandria, VA"]
+}
